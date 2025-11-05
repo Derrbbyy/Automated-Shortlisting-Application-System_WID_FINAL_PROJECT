@@ -1,18 +1,18 @@
 
 
-# WID Training Application & Shortlisting System
+# WID Training Automated Application & Shortlisting System
 
 A comprehensive web-based application system for Women in Development (WID) training programs with automated screening and shortlisting functionality.
 
 ## Features
 
-### 🎯 Core Functionality
+###  Core Functionality
 - **Automated Application Processing**: Applications are automatically scored based on predefined criteria
 - **Real-time Shortlisting**: Instant feedback on application status
 - **Comprehensive Form**: Collects personal info, education, experience, and preferences
 - **Admin Dashboard**: View all applications, statistics, and manage data
 
-### 📊 Scoring System
+###  Scoring System
 Applications are evaluated based on:
 - **Education Level** (1-5 points): High school to PhD
 - **Work Experience** (0-10 points): 0.5 points per year of experience
@@ -83,7 +83,7 @@ const SCORING_CRITERIA = {
         'master': 4,
         'phd': 5
     },
-    // ... other criteria
+    
 };
 ```
 
